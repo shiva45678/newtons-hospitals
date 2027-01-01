@@ -79,8 +79,7 @@
       "operatingSystem": "Android, iOS, Web",
       "applicationCategory": "MedicalApplication",
       "offers": { "@type": "Offer", "price": "990", "priceCurrency": "INR" },
-      "description": "All-in-one hospital management & partnership platform (Newtons Hospitals & Ai HMS) with AI Scribe, clinical AI agents, Newtons Rx/Dx tools, pharmacy & turn-key operations.",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "120" }
+      "description": "All-in-one hospital management & partnership platform (Newtons Hospitals & Ai HMS) with AI Scribe, clinical AI agents, Newtons Rx/Dx tools, pharmacy & turn-key operations."
     }
   ]
 }
@@ -276,7 +275,7 @@ a { text-decoration: none; color: inherit; }
 .hero-desc { font-size: 1rem; color: var(--txt2); max-width: 480px; margin-bottom: 24px; }
 .hero-action-box { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
 .hero-stats {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
   padding: 14px; text-align: center;
 }
@@ -290,11 +289,15 @@ a { text-decoration: none; color: inherit; }
   padding: 24px; box-shadow: var(--shadow);
 }
 .hv-title { font-family: var(--mono); font-size: 0.68rem; font-weight: 600; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.08em; }
-.hv-big { display: block; font-size: 2.3rem; font-weight: 800; line-height: 1.1; margin: 10px 0 18px; letter-spacing: -0.03em; }
-.hv-bar-group { display: flex; flex-direction: column; gap: 12px; margin-bottom: 18px; }
-.hv-bar-row { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 600; color: var(--txt2); margin-bottom: 4px; }
-.hv-bar-track { height: 6px; background: var(--surf2); border: 1px solid var(--bdr); border-radius: 4px; overflow: hidden; }
-.hv-bar-fill { height: 100%; background: var(--accent); }
+.hv-big { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.1; margin: 10px 0 18px; letter-spacing: -0.03em; }
+.hv-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.hv-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding-bottom: 10px; border-bottom: 1px solid var(--bdr); font-size: 0.82rem;
+}
+.hv-row:last-child { border-bottom: none; padding-bottom: 0; }
+.hv-row span { color: var(--txt2); }
+.hv-row strong { color: var(--txt); font-weight: 600; text-align: right; }
 .hv-meta {
   border-top: 1px solid var(--bdr); padding-top: 14px;
   display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
@@ -384,23 +387,6 @@ section { padding: 64px 0; }
 .focus-item span { display: block; font-size: 0.79rem; color: var(--txt2); line-height: 1.4; }
 .spec-panel-foot { display: flex; justify-content: flex-end; }
 
-/* TESTIMONIALS */
-.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
-.tcard {
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
-  padding: 20px; display: flex; flex-direction: column; gap: 12px;
-}
-.stars { color: var(--ochre); font-size: 0.85rem; letter-spacing: 2px; }
-.tcard-text { font-size: 0.87rem; color: var(--txt2); line-height: 1.55; flex: 1; font-style: italic; }
-.tcard-author { display: flex; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid var(--bdr); }
-.tav {
-  width: 32px; height: 32px; border-radius: 50%;
-  background: var(--surf2); border: 1px solid var(--bdr2);
-  display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700;
-}
-.tav-name { font-size: 0.82rem; font-weight: 700; }
-.tav-city { font-size: 0.7rem; color: var(--txt3); }
-
 /* PRODUCTS */
 .hms-showcase { max-width: 680px; margin: 28px auto 0; }
 .split-card {
@@ -435,14 +421,13 @@ section { padding: 64px 0; }
 
 /* PRICING */
 .pricing-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
-  max-width: 780px; margin: 28px auto 0;
+  display: grid; grid-template-columns: 1fr; gap: 16px;
+  max-width: 440px; margin: 28px auto 0;
 }
 .price-card {
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
   padding: 24px; display: flex; flex-direction: column;
 }
-.price-card.gold { border-top: 2px solid var(--ochre); }
 .price-card.featured { border-top: 2px solid var(--accent); }
 .price-card h3 { font-size: 1.05rem; margin-bottom: 3px; }
 .price-desc { font-size: 0.82rem; color: var(--txt2); margin-bottom: 14px; }
@@ -570,7 +555,7 @@ footer {
   .hero-inner { grid-template-columns: 1fr; gap: 32px; }
   .hero-visual { display: none; }
   .about-grid, .contact-grid, .spec-layout { grid-template-columns: 1fr; gap: 28px; }
-  .testi-grid, .branches-grid { grid-template-columns: 1fr 1fr; }
+  .branches-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 768px) {
   .mobile-bottom-dock { display: block; }
@@ -580,9 +565,8 @@ footer {
   .menu-toggle { display: flex; }
   .nav-container { padding: 0 16px; height: 58px; }
   #hero { padding: 78px 0 36px; }
-  .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .afl, .ci-list, .focus-grid, .feature-list, .modal-actions { grid-template-columns: 1fr; }
-  .pricing-grid, .testi-grid, .branches-grid, .ft-grid { grid-template-columns: 1fr; }
+  .branches-grid, .ft-grid { grid-template-columns: 1fr; }
   .ft-bottom { flex-direction: column; text-align: center; }
   .field input, .field select, .field textarea { font-size: 1rem; }
 }
@@ -672,30 +656,24 @@ footer {
         </div>
 
         <div class="hero-stats">
-          <div><div class="hstat-num">1L+</div><div class="hstat-lbl">Cases</div></div>
           <div><div class="hstat-num">5</div><div class="hstat-lbl">Centers</div></div>
-          <div><div class="hstat-num">95%</div><div class="hstat-lbl">Accuracy</div></div>
-          <div><div class="hstat-num">10k+</div><div class="hstat-lbl">Doctors</div></div>
+          <div><div class="hstat-num">2</div><div class="hstat-lbl">States</div></div>
+          <div><div class="hstat-num">7</div><div class="hstat-lbl">Care Areas</div></div>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="hv-main">
-          <span class="hv-title">Newtons Dx Precision</span>
-          <span class="hv-big">3× Faster Dx</span>
-          <div class="hv-bar-group">
-            <div>
-              <div class="hv-bar-row"><span>Cardiology</span><span>97%</span></div>
-              <div class="hv-bar-track"><div class="hv-bar-fill" style="width:97%"></div></div>
-            </div>
-            <div>
-              <div class="hv-bar-row"><span>Radiology</span><span>94%</span></div>
-              <div class="hv-bar-track"><div class="hv-bar-fill" style="width:94%"></div></div>
-            </div>
+          <span class="hv-title">Care &amp; Platform Overview</span>
+          <span class="hv-big">5 Centers</span>
+          <div class="hv-list">
+            <div class="hv-row"><span>Regions Served</span><strong>AP &amp; Telangana</strong></div>
+            <div class="hv-row"><span>Clinical Focus</span><strong>Chronic &amp; Specialty Care</strong></div>
+            <div class="hv-row"><span>Hospital Suite</span><strong>Newtons OS &amp; HMS</strong></div>
           </div>
           <div class="hv-meta">
             <span><i class="fa-solid fa-shield-halved ic-action"></i> Private Records</span>
-            <span><i class="fa-solid fa-clock"></i> 24/7 Access</span>
+            <span><i class="fa-brands fa-whatsapp ic-action"></i> Direct Booking</span>
           </div>
         </div>
       </div>
@@ -732,35 +710,8 @@ footer {
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section id="testimonials" class="alt-bg">
-  <div class="wrap">
-    <div class="center">
-      <div class="eyebrow">Reviews</div>
-      <h2 class="sec-title">Patient Stories</h2>
-    </div>
-    <div class="testi-grid">
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="tcard-text">"Clear explanations and attentive follow-up throughout my visit."</p>
-        <div class="tcard-author"><div class="tav">S</div><div><div class="tav-name">Srinivasa Rao</div><div class="tav-city">Nandigama</div></div></div>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="tcard-text">"Quick check-in and reassuring care from the clinical team."</p>
-        <div class="tcard-author"><div class="tav">P</div><div><div class="tav-name">Padmavathi Reddy</div><div class="tav-city">Madhira</div></div></div>
-      </div>
-      <div class="tcard">
-        <div class="stars">★★★★★</div>
-        <p class="tcard-text">"Smooth experience from diagnostics to prescription."</p>
-        <div class="tcard-author"><div class="tav">R</div><div><div class="tav-name">Ramesh Babu</div><div class="tav-city">Jaggayyapeta</div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- HMS -->
-<section id="products">
+<section id="products" class="alt-bg">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Newtons OS</div>
@@ -792,29 +743,14 @@ footer {
 </section>
 
 <!-- PRICING -->
-<section id="pricing" class="alt-bg">
+<section id="pricing">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Subscriptions</div>
-      <h2 class="sec-title">Plans &amp; Membership</h2>
+      <h2 class="sec-title">HMS Pricing</h2>
     </div>
 
     <div class="pricing-grid">
-      <div class="price-card gold">
-        <h3>Gold Membership</h3>
-        <p class="price-desc">Patients &amp; families</p>
-        <div class="price-row"><span class="price-amount">₹100</span><span class="price-period">/ mo</span></div>
-        <div class="price-alt">Valid across Newtons Hospitals &amp; Ai</div>
-        <div class="price-divider"></div>
-        <ul class="price-features">
-          <li><i class="fa-solid fa-check"></i> Unlimited free consultations</li>
-          <li><i class="fa-solid fa-check"></i> Priority appointment slots</li>
-          <li><i class="fa-solid fa-check"></i> 80% off medications</li>
-          <li><i class="fa-solid fa-check"></i> Ongoing chronic follow-up</li>
-        </ul>
-        <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp(null,null,'gold')"><i class="fa-brands fa-whatsapp"></i> Join Gold</button>
-      </div>
-
       <div class="price-card featured">
         <h3>Newtons Hospitals &amp; Ai HMS</h3>
         <p class="price-desc">Hospitals, clinicians &amp; partners</p>
@@ -834,7 +770,7 @@ footer {
 </section>
 
 <!-- ABOUT -->
-<section id="about">
+<section id="about" class="alt-bg">
   <div class="wrap">
     <div class="about-grid">
       <div>
@@ -869,7 +805,7 @@ footer {
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="alt-bg">
+<section id="contact">
   <div class="wrap">
     <div class="contact-grid">
       <div>
@@ -1015,11 +951,10 @@ const showToast = (msg) => {
   toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
 };
 
-function bookWhatsApp(branchId = null, specId = null, plan = null) {
+function bookWhatsApp(branchId = null, specId = null) {
   const b = branchId ? BRANCHES.find(x => x.id === branchId) : null;
   const s = specId ? SPECIALTIES.find(x => x.id === specId) : null;
   let msg = 'Hello Newtons Hospitals & Ai, I would like to book a consultation';
-  if (plan === 'gold') msg += ' and join Gold Membership (₹100/mo)';
   if (s) msg += ` for ${s.name}`;
   if (b) msg += ` at ${b.name}`;
   msg += '.';
